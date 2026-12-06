@@ -4,6 +4,7 @@ from models import Transaction, BudgetTracker
 
 def save_data(filepath: str, tracker: BudgetTracker) -> None:
     payload = {
+        "usd_to_ngn_rate": tracker.usd_to_ngn_rate,
         "category_limits": tracker.category_limits,
         "transactions": [tx.to_dict() for tx in tracker.transactions],
     }
@@ -26,6 +27,7 @@ def load_data(filepath: str) -> BudgetTracker:
         print(f"⚠️ Warning: Could not read {filepath} ({err}). Starting fresh.")
         return tracker
 
+    tracker.usd_to_ngn_rate = float(payload.get("usd_to_ngn_rate", 1600.0))
     tracker.category_limits = payload.get("category_limits", {})
     for row in payload.get("transactions", []):
         try:
