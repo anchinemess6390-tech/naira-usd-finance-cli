@@ -2,7 +2,7 @@
 
 A dual-currency command-line personal finance and budget tracker built with Python. Log income and expenses in **NGN (₦)** or **USD (\$)**, set monthly category spending limits, get automatic **80% / 100% budget alerts**, and export reports to CSV.
 
-# Features
+## Features
 * **Dual-Currency Tracking:** Record transactions in NGN or USD with automatic conversion using a configurable exchange rate.
 * **Category Budget Alerts:** Triggers terminal warnings when category spending reaches **80%** (`⚠️ WARNING`) or **100%+** (`🚨 ALERT`).
 * **Persistent JSON Storage:** Automatically saves and loads transactions, limits, and exchange rates in `data.json` with built-in error handling for missing or corrupted files.

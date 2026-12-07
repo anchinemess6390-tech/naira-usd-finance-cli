@@ -36,4 +36,3 @@ def load_data(filepath: str) -> BudgetTracker:
             print("⚠️ Skipping a corrupted transaction entry in saved data.")
 
     return tracker
-# make sure u choose the right numbers
