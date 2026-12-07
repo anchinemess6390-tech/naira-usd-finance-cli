@@ -1,4 +1,4 @@
-## Naira-USD Finance CLI (`naira-usd-finance-cli`)
+# Naira-USD Finance CLI (`naira-usd-finance-cli`)
 
 A dual-currency command-line personal finance and budget tracker built with Python. Log income and expenses in **NGN (₦)** or **USD (\$)**, set monthly category spending limits, get automatic **80% / 100% budget alerts**, and export reports to CSV.
 
