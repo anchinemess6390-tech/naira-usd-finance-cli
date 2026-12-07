@@ -48,7 +48,7 @@ class BudgetTracker:
         return amount_ngn / self.usd_to_ngn_rate
 
     def add_transaction(self, tx: Transaction) -> str | None:
-        # 1
+        
         self.transactions.append(tx)
         if tx.tx_type.strip().lower() == "expense":
             return self.check_budget_alert(tx.category)
