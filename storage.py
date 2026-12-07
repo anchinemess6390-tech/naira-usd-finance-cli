@@ -36,3 +36,4 @@ def load_data(filepath: str) -> BudgetTracker:
             print("⚠️ Skipping a corrupted transaction entry in saved data.")
 
     return tracker
+## this is the end of the code
